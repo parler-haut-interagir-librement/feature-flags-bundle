@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=99d25b603c3aaf47db71593c3ad2ec1eedc1ef0f3f23833c02a8ca91ca4ff0e7 -->
+<!-- phil-dev source-sha256=04d5b88d87ef7c773c6a8b1a23764a81dfef9c858898b23cbc537d79b8485379 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/feature-flags-bundle` sont consignés dan
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-11
 
-La prochaine version est la 0.1.4-alpha.
+### Modifié
+
+- Accepte `phil/circuit-breaker` 0.2, la version mineure qu'ouvre sa branche principale, en plus de la 0.1.
+- Accepte `phil/circuit-breaker-bundle` 0.3, la version mineure qu'ouvre sa branche principale, en plus de la 0.2.
+
+## 0.1.4-alpha - 2026-12-08
 
 ### Sécurité
 
