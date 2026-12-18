@@ -1,5 +1,7 @@
 # phil/feature-flags-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/feature-flags-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/feature-flags-bundle)
+
 **Turn a feature off without a deploy, run an A/B test, and force a failing third party's circuit open.**
 
 phil/feature-flags-bundle gives a Symfony application two tools. Feature flags withdraw a new feature at once.
@@ -72,7 +74,7 @@ profiler panel shows the flags a request evaluated.
 ## Requirements
 
 - PHP 8.5 or later, with `ext-mbstring` (and `ext-hash`, always compiled in);
-- Symfony 8.2 components (`config`, `console`, `dependency-injection`, `http-foundation`, `http-kernel`, `routing`),
+- Symfony 8.2.2 components (`config`, `console`, `dependency-injection`, `http-foundation`, `http-kernel`, `routing`),
   `twig/twig` 3.21 or later, `psr/clock`, `phil/ddd-bundle`, `phil/circuit-breaker` and
   `phil/circuit-breaker-bundle`;
 - Doctrine DBAL 4.5 and ORM 3.7;

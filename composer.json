@@ -18,9 +18,10 @@
         "doctrine/dbal": "^4.6",
         "doctrine/orm": "^3.8",
         "phil/circuit-breaker": "^0.1@dev || ^0.2@dev",
-        "phil/circuit-breaker-bundle": "^0.3.1@dev",
-        "phil/ddd-bundle": "^0.4.1@dev",
-        "phil/enums": "^0.3@dev",
+        "phil/circuit-breaker-bundle": "^0.3.2@dev",
+        "phil/ddd": "^0.1@dev",
+        "phil/ddd-bundle": "^0.5@dev",
+        "phil/enums": "^0.3@dev || ^0.4@dev",
         "psr/clock": "^1.0",
         "psr/log": "^3.0",
         "symfony/config": "^8.2",
@@ -44,7 +45,7 @@
         "symfony/framework-bundle": "^8.2",
         "symfony/security-bundle": "^8.2.2",
         "symfony/twig-bundle": "^8.2",
-        "symfony/ux-twig-component": "^3.9",
+        "symfony/ux-twig-component": "^3.9.1",
         "twig/extra-bundle": "^3.31"
     },
     "conflict": {
@@ -68,7 +69,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.2.x-dev"
+            "dev-main": "0.3.x-dev"
         }
     }
 }

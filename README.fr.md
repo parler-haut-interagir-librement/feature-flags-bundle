@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=b319fceaaddb51e2453dd36504fb3272b3dffa9e1746ca2a217d0b5bae6afae7 -->
+<!-- phil-dev source-sha256=08e8d0c10736f3cd1993507e3c4c4be0aaddfd6b9d5390199c5ba14c26974821 -->
 # phil/feature-flags-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/feature-flags-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/feature-flags-bundle)
 
 **Désactivez une fonctionnalité sans déploiement, menez un test A/B et forcez l'ouverture du circuit d'un tiers
 défaillant.**
@@ -80,8 +82,8 @@ chaque réponse donne sa raison. Un panneau du profileur montre les indicateurs 
 ## Prérequis
 
 - PHP 8.5 ou plus récent, avec `ext-mbstring` (et `ext-hash`, toujours compilée) ;
-- les composants Symfony 8.2 (`config`, `console`, `dependency-injection`, `http-foundation`, `http-kernel`, `routing`),
-  `twig/twig` 3.21 ou plus récent, `psr/clock`, `phil/ddd-bundle`, `phil/circuit-breaker` et
+- les composants Symfony 8.2.2 (`config`, `console`, `dependency-injection`, `http-foundation`, `http-kernel`,
+  `routing`), `twig/twig` 3.21 ou plus récent, `psr/clock`, `phil/ddd-bundle`, `phil/circuit-breaker` et
   `phil/circuit-breaker-bundle` ;
 - Doctrine DBAL 4.5 et ORM 3.7 ;
 - dans l'application : FrameworkBundle et `symfony/clock`, TwigBundle pour les fonctions Twig et l'administration,
