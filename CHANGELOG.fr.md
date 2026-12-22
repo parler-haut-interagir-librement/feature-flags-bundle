@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0cac93f5424e6b2dfe28aff2a781f87b701a2d1edb8b453996609162b52f080f -->
+<!-- phil-dev source-sha256=d21359421ffb8030cc579f0748aa3d6428dcd4191116f45ef9a1e07505ba5eac -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,25 @@
 Tous les changements notables de `phil/feature-flags-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-22
+
+### Modifié
+
+- `updated_at` de `phil_feature_flags_definition` et de `phil_feature_flags_state` est écrit et lu en
+  `datetime_utc_immutable` plutôt qu'en `datetime_immutable` : le moment d'un changement ne dépend plus du fuseau de PHP
+  ni de celui de l'horloge (CT-05). Le type SQL des colonnes ne change pas, donc aucune migration ne suit. Les rangées
+  écrites pendant que PHP tournait dans un autre fuseau qu'UTC gardent leur heure murale : convertissez-les une fois
+  avec `phil-dev utc:convert phil_feature_flags_definition.updated_at phil_feature_flags_state.updated_at --from=<fuseau>`
+  de `phil/dev-tools` 0.9, `--force` pour écrire. Voir `doc/fr/database-store.md`.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
+- Exige `phil/circuit-breaker-bundle` 0.3.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.3.0-alpha - 2026-12-18
 
